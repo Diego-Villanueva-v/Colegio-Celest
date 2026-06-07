@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colegio Celest | Inicio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+
+  <header class="site-header">
+    <div class="container header-wrap">
+      <img src="img/logo.png" alt="Logo del Colegio Celest" class="logo">
+      <h1>Colegio Celest</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="galeria.html">Galería</a>
+      <a href="registro.html">Registro</a>
+      <a href="talleres.html">Talleres</a>
+    </nav>
+  </header>
+  
+
+  <main>
+    <section>
+      <img src="img/hero_banner.jpg" alt="Banner de bienvenida" width="450">
+      <h2>Bienvenidos al Colegio Celest</h2>
+      <p>Aprende hoy para construir el futuro.</p>
+    </section>
+
+
+<!--carrusel de imagenes-->
+
+    <div class="carrusel">
+  <div class="carrusel-inner">
+    <div class="carrusel-item active"><img src="img/imagen1.jpg" alt="Imagen 1"></div>
+    <div class="carrusel-item"><img src="img/imagen2.jpg" alt="Imagen 2"></div>
+    <div class="carrusel-item"><img src="img/imagen3.jpg" alt="Imagen 3"></div>
+  </div>
+
+
+  <!-- Controles -->
+  <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+  <button class="next" onclick="moveSlide(1)">&#10095;</button>
+</div>
+
+
+    <section>
+      <h2>Misión y Visión</h2>
+      <p>Nuestra misión es formar estudiantes responsables, respetuosos y creativos.</p>
+      <p>Nuestra visión es ser un colegio reconocido por su calidad académica y valores.</p>
+    </section>
+  </main>
+
+
+
+<footer id="site-footer">
+  <p>Contacto: contacto@colegiocelest.cl | +56 9 1234 5678</p>
+    <p>&copy;2026 Colegio Celest. | Todos los derechos reservados | UCSC.</p>
+    <nav class="footer-nav">
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+      <a href="#">Sitemap</a>
+    </nav>
+  </footer>
+
+  <script src="js/script.js"></script>
+  </body>
+  </html>

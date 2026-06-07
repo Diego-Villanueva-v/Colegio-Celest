@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro | Proyecto 1</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrap">
+      <img src="img/logo.png" alt="Logo del colegio" class="logo">
+      <h1>Formulario de Registro</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="galeria.html">Galería</a>
+      <a href="registro.html" aria-current="page">Registro</a>
+      <a href="talleres.html">Talleres</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Completa tus datos</h2>
+      <form class="form">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej. María Pérez" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.cl" required>
+
+        <label for="grado">Grado</label>
+        <select id="grado" name="grado" required>
+          <option value="">Selecciona una opción</option>
+          <option>Primero</option>
+          <option>Segundo</option>
+          <option>Tercero</option>
+        </select>
+
+        <button type="submit" class="btn">Enviar registro</button>
+      </form>
+    </section>
+  </main>
+
+<footer id="site-footer">
+  <p>Contacto: contacto@colegiocelest.cl | +56 9 1234 5678</p>
+    <p>&copy;2026 Colegio Celest. | Todos los derechos reservados | UCSC.</p>
+    <nav class="footer-nav">
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+      <a href="#">Sitemap</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
